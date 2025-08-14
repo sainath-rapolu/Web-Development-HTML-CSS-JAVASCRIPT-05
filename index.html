@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderlust - Travel & Tourism</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h1>Wanderlust</h1>
+        <div class="buttons">
+            <button class="btn-primary" id="loginBtn">Login</button>
+            <button class="btn-secondary" id="signupBtn">Sign Up</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div>
+            <h1>Explore the World with Wanderlust</h1>
+            <p>Your adventure starts here. Find the best destinations and experiences.</p>
+            <a href="#destinations">Discover Now</a>
+        </div>
+    </section>
+
+    <!-- Destinations -->
+    <section class="destinations" id="destinations">
+        <h2>Popular Destinations</h2>
+        <div class="grid">
+            <div class="destination-card">
+                <img src="https://placehold.co/400x250" alt="Paris">
+                <div class="content">
+                    <h3>Paris, France</h3>
+                    <p>The city of lights, love, and unforgettable memories.</p>
+                </div>
+            </div>
+            <div class="destination-card">
+                <img src="https://placehold.co/400x250" alt="Bali">
+                <div class="content">
+                    <h3>Bali, Indonesia</h3>
+                    <p>Paradise beaches and lush tropical landscapes.</p>
+                </div>
+            </div>
+            <div class="destination-card">
+                <img src="https://placehold.co/400x250" alt="New York">
+                <div class="content">
+                    <h3>New York, USA</h3>
+                    <p>The city that never sleeps with endless attractions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <h2>Login</h2>
+            <input type="email" placeholder="Email">
+            <input type="password" placeholder="Password">
+            <button class="btn-primary">Login</button>
+            <button class="close-btn" id="closeLogin">Cancel</button>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="modal" id="signupModal">
+        <div class="modal-content">
+            <h2>Sign Up</h2>
+            <input type="text" placeholder="Name">
+            <input type="email" placeholder="Email">
+            <input type="password" placeholder="Password">
+            <button class="btn-secondary">Sign Up</button>
+            <button class="close-btn" id="closeSignup">Cancel</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
